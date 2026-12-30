@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Never commit organisation data or monitoring output
+runs/
+backtest/
+freeze/
+triage/
+*.json
+!taxonomy/**/machinetag.json
+scripts/watchlist_pir1.csv
+scripts/aliases.csv
+scripts/*.txt
+scripts/*_cves.csv
+scripts/*_pairs.csv
+
+# Secrets
+.env
+*.key
