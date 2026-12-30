@@ -1,0 +1,6 @@
+ID,Type,Watch string,Version min,Version max,Exposure,Mail enabled,PIR 1,PIR 2,PIR 3,Hurt-most flag,Owner (role),Supplied or managed by (register ID),Source,Version confidence,Date added,Notes
+D01,Domain,example.org,,,External,Yes,NO,YES,YES,Not assessed,IT lead,,Identity-provider verified domains,N/A,YYYY-MM-DD,EXAMPLE row (reserved documentation value): replace or delete
+N01,IP range,192.0.2.10,,,External,N/A,NO,NO,YES,Not assessed,IT lead,V01,IT partner inventory,N/A,YYYY-MM-DD,"EXAMPLE row. A single address is entered without ""/32"" because matching is exact text"
+A01,OS,microsoft:windows_11,10.0.22631.1000,10.0.26100.2000,Internal,N/A,YES,NO,NO,Not assessed,IT lead,,Device-management export,High,YYYY-MM-DD,EXAMPLE row: oldest and newest installed build
+A02,Software,google:chrome,130.0.6723.58,140.0.7339.80,Internal,N/A,YES,NO,NO,Not assessed,IT lead,,Device-management export,High,YYYY-MM-DD,EXAMPLE row
+E01,Appliance,examplevendor:firewall_os (model),7.0.0,7.0.0,External,N/A,YES,NO,NO,YES,IT lead,V01,IT partner inventory,High,YYYY-MM-DD,EXAMPLE row: hurt-most flag confirmed by the decision owner

@@ -1,0 +1,44 @@
+{
+  "namespace": "sme-cti",
+  "description": "Triage and routing vocabulary for a lightweight SME CTI framework: PIR, response path, match state, decision.",
+  "version": 1,
+  "exclusive": false,
+  "predicates": [
+    {"value": "pir", "expanded": "Priority intelligence requirement", "exclusive": true},
+    {"value": "route", "expanded": "Response path", "exclusive": true},
+    {"value": "state", "expanded": "PIR 1 match state after the version check", "exclusive": true},
+    {"value": "decision", "expanded": "Analyst decision at triage", "exclusive": true}
+  ],
+  "values": [
+    {"predicate": "pir", "entry": [
+      {"value": "1", "expanded": "PIR 1: exploited vulnerability in software or devices the organisation runs"},
+      {"value": "2", "expanded": "PIR 2: credentials on the organisation's domains exposed"},
+      {"value": "3", "expanded": "PIR 3: the organisation's domains or IPs in malicious-activity feeds"},
+      {"value": "4", "expanded": "PIR 4: Tier 1/2 vendor breach or incident"},
+      {"value": "5", "expanded": "PIR 5: exploited vulnerability in a product supplied by a Tier 1/2 vendor"}
+    ]},
+    {"predicate": "route", "entry": [
+      {"value": "internal", "expanded": "Internal defensive action"},
+      {"value": "vendor", "expanded": "Vendor risk register"}
+    ]},
+    {"predicate": "state", "entry": [
+      {"value": "confirmed", "expanded": "Installed version affected"},
+      {"value": "possible_between", "expanded": "Installed versions straddle the affected range"},
+      {"value": "manual_review", "expanded": "Public data not usable for an automatic version check"},
+      {"value": "not_listed_in_nvd", "expanded": "Product matched, NVD has no entry"},
+      {"value": "possible_no_version_data", "expanded": "Product matched, no version data"},
+      {"value": "not_affected", "expanded": "Product matched, installed version not affected"}
+    ]},
+    {"predicate": "decision", "entry": [
+      {"value": "patch-now", "expanded": "Patch or mitigate now"},
+      {"value": "mitigate", "expanded": "Compensating control applied"},
+      {"value": "force-reset", "expanded": "Credential reset or MFA review"},
+      {"value": "block", "expanded": "Indicator blocked or incident investigated"},
+      {"value": "vendor-contacted", "expanded": "Vendor contacted for assurance"},
+      {"value": "register-updated", "expanded": "Vendor risk register updated"},
+      {"value": "normal-cycle", "expanded": "True match, handled in the normal patch cycle"},
+      {"value": "accept", "expanded": "True match, risk accepted"},
+      {"value": "dismissed", "expanded": "Not a true match after checking"}
+    ]}
+  ]
+}

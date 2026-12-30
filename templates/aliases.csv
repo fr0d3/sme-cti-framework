@@ -1,0 +1,10 @@
+id,vendor_regex,product_regex,text_regex,cpe_vendor,cpe_product,nvd_check,branch_depth,note
+A01,^Microsoft,^(Windows|Win32k),,^microsoft$,^windows_11,yes,3,"EXAMPLE. KEV names Windows components 'Windows ...'. branch_depth 3: NVD lists each Windows release (22H2, 23H2 ...) as its own product"
+A01,^Microsoft,^Internet Key Exchange,,^microsoft$,^windows_11,yes,3,EXAMPLE. A Windows component that KEV files under its own product name
+A02,^Google,Chrom,,^google$,^chrome,yes,,EXAMPLE. Chromium and Chromium V8 entries
+A02,^Google,^(Dawn|Skia),,^google$,^chrome,yes,,EXAMPLE. Chromium graphics components
+A03,^Microsoft,Edge,,^microsoft$,^edge,no,,EXAMPLE. nvd_check=no: NVD rarely lists Edge with its own version numbers for Chromium CVEs. Resolve from the vendor advisory
+A03,^Google,Chromium,,^microsoft$,^edge,no,,EXAMPLE. Recorded decision: Chromium engine flaws are counted for Edge. nvd_check=no as above
+A04,^Adobe,Acrobat|Reader,,^adobe$,^acrobat_reader|^reader,yes,,"EXAMPLE. KEV usually lists Acrobat and Reader as one entry, so an Acrobat row and a Reader row both match"
+A05,^Apple,macOS,,^apple$,^(macos|mac_os_x),yes,,EXAMPLE. Entries filed under macOS
+A05,^Apple,^Multiple Products$,macOS|multiple Apple products,^apple$,^(macos|mac_os_x),yes,,"EXAMPLE. Umbrella entries count only when the KEV text names the product, or names no product at all"
